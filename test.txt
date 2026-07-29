@@ -1,0 +1,2 @@
+0I
+const BulletFeedback = ({ text }) => {

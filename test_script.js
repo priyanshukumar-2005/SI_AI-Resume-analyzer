@@ -1,0 +1,1 @@
+const fs = require("fs");let c = fs.readFileSync("backend/utils/aiService.js", "utf8");let idx = c.lastIndexOf("/* ------- 6. Interview Questions Generator ------- */");if (idx >= 0) { c = c.substring(0, idx); }c = c.trimEnd() + String.fromCharCode(10);console.log("OK");

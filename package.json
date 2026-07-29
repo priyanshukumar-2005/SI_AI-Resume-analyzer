@@ -1,0 +1,15 @@
+{
+  "name": "ai-resume-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Integrated Resume Builder & Analyzer (MERN + Gemini/OpenAI)",
+  "scripts": {
+    "install:all": "npm.cmd install --prefix backend && npm.cmd install --prefix frontend",
+    "dev:backend": "npm.cmd run dev --prefix backend",
+    "dev:frontend": "npm.cmd start --prefix frontend",
+    "dev": "concurrently \"npm.cmd run dev:backend\" \"npm.cmd run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
